@@ -81,7 +81,7 @@ players.forEach(p=>{
 });
 const survivorWeek11Results={"Bills":{advanced:true,result:'W 26–9 vs Dolphins'},"Chiefs":{advanced:true,result:'W 34–7 vs Cardinals'}};
 const gameLabel=g=>g.status==='Not started'?`${g.away} @ ${g.home} · ${g.day} ${g.clock}`:`${g.away} ${g.as} @ ${g.home} ${g.hs}`;
-const pendingNote=p=>{const g=week11ByTeam[p.w11];return g?(g.status==='Live'?`LIVE ${g.clock}`:`${g.day} ${g.clock||''}`.trim()):'not started';};
+const pendingNote=p=>{const t=week11ByTeam[p.w11];if(!t)return 'not started';const g=t.game;return g.status==='Live'?`LIVE ${g.clock}`:`${g.day} ${g.clock||''}`.trim();};
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 function render(){
  const sorted=[...players].sort((a,b)=>b.through11-a.through11||a.name.localeCompare(b.name));
