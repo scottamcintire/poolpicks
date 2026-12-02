@@ -24,9 +24,9 @@ details summary{cursor:pointer;font-weight:700;color:var(--accent)}details[open]
 .cards{grid-template-columns:repeat(4,1fr)}.live{color:#b45309;font-weight:700;font-size:12px}.elim{color:#b91c1c;font-weight:700;font-size:12px}.top3{display:inline-block;white-space:nowrap;margin-top:4px;padding:2px 6px;border-radius:999px;background:#fef3c7;color:#92400e;font-size:10px;font-weight:800;letter-spacing:.03em}.qa li{margin:2px 0}.impact{display:block;font-size:11px;font-weight:600;color:#475569;margin-top:3px}
 @media(max-width:700px){.cards,.featured-picks,.smallgrid{grid-template-columns:1fr}header{padding:20px}main{padding:12px}h1{font-size:25px}}
 </style></head><body>
-<header><h1>Total Points Pool</h1><p>Season leaderboard • single-use team tracker • Updated Sun, Nov 29, 2026, 4:32 PM ET · Week 12 in progress — standings provisional</p></header>
+<header><h1>Total Points Pool</h1><p>Season leaderboard • single-use team tracker • Updated Wed, Dec 2, 2026, 8:30 AM ET · Week 12 FINAL — all games complete</p></header>
 <main>
-<div class="notice"><strong>Week 12 standings — provisional; games still in progress.</strong> Official totals through Week 11 come from the pool sheet and are final. Week 12 points are added <b>only from FINAL games</b>; the “Live” column adds in-progress scores for information only. Scores retrieved <span id="scoreStamp"></span>. <span id="noticeStatus"></span></div>
+<div class="notice"><strong>Week 12 standings — FINAL.</strong> All 16 Week 12 games are complete (last game: Panthers 38, Bucs 20 on Monday night). Official totals through Week 11 come from the pool sheet; Week 12 points are from final NFL scores. Scores retrieved <span id="scoreStamp"></span>. <span id="noticeStatus"></span></div>
 <div class="featured-picks" id="featured"></div>
 <div class="cards">
   <div class="card"><div class="label">Leader</div><div class="big" id="leader"></div><div class="sub" id="leadsub">Thru W11 + final W12 games</div></div>
@@ -56,7 +56,7 @@ const survivorWeek8=[{"name":"DiSarcina","pick":"Cowboys"},{"name":"S. McIntire"
 const survivorWeek9=[{"name":"Picardi","pick":"BYE"},{"name":"Bechta","pick":"Jaguars"},{"name":"O'Rourke","pick":"Chiefs"},{"name":"S. McIntire","pick":"Chiefs"},{"name":"Leonard","pick":"Chiefs"},{"name":"Morrison","pick":"49ers"}];
 const survivorPicks=[{"name":"Picardi","pick":"Jaguars"},{"name":"Bechta","pick":"Bills"},{"name":"O'Rourke","pick":"Jaguars"},{"name":"S. McIntire","pick":"Jaguars"},{"name":"Leonard","pick":"Jaguars"},{"name":"Morrison","pick":"Rams"}];
 const survivorWeek11=[{"name": "Picardi", "pick": "Chiefs"}, {"name": "Bechta", "pick": "Chiefs"}, {"name": "O'Rourke", "pick": "Bills"}, {"name": "S. McIntire", "pick": "Bills"}, {"name": "Leonard", "pick": "Bills"}, {"name": "Morrison", "pick": "Bills"}];
-const SCORE_UPDATE={stamp:'Sun, Nov 29, 2026 · 4:32 PM ET',source:'fleaflicker.com live scoreboard (finals cross-checked with NFL.com, ESPN and Bleacher Report)'};
+const SCORE_UPDATE={stamp:'Wed, Dec 2, 2026 · 8:30 AM ET',source:'plaintextsports.com (all games confirmed final on NFL.com)'};
 const W11_SOURCE='Final scores from plaintextsports.com (cross-checked with NFL.com and ESPN); Week 11 cumulative totals from the official pool sheet';
 const QA=[];      // discrepancies to flag (never auto-corrected)
 const QA_OK=[];   // checks that passed
@@ -73,8 +73,8 @@ const week11Games=[
  {day:'Sun Nov 22',away:'Jets',as:27,home:'Chargers',hs:24,status:'Final'},
  {day:'Sun Nov 22',away:'Jaguars',as:18,home:'Giants',hs:23,status:'Final'},
  {day:'Sun Nov 22',away:'Raiders',as:24,home:'Broncos',hs:38,status:'Final'},
- {day:'Sun Nov 22',away:'Vikings',as:null,home:'49ers',hs:null,status:'Final',note:'final score not re-retrieved; no pool picks'},
- {day:'Mon Nov 23',away:'Bengals',as:20,home:'Commanders',hs:null,status:'Final',note:'Bengals 20 matches the official Week 11 totals; Commanders score not retrieved'}
+ {day:'Sun Nov 22',away:'Vikings',as:10,home:'49ers',hs:35,status:'Final'},
+ {day:'Mon Nov 23',away:'Bengals',as:20,home:'Commanders',hs:22,status:'Final'}
 ];
 
 // ===== OFFICIAL BASELINE =====
@@ -115,11 +115,11 @@ const week12Games=[
  {day:'Sun Nov 29',away:'Ravens',as:23,home:'Texans',hs:26,status:'Final',note:'OT'},
  {day:'Sun Nov 29',away:'Jets',as:23,home:'Dolphins',hs:12,status:'Final'},
  {day:'Sun Nov 29',away:'Titans',as:20,home:'Jaguars',hs:37,status:'Final'},
- {day:'Sun Nov 29',away:'Patriots',as:0,home:'Chargers',hs:6,status:'Live',clock:'Q1 3:21'},
- {day:'Sun Nov 29',away:'Seahawks',as:0,home:'49ers',hs:0,status:'Live',clock:'Q1 11:14'},
- {day:'Sun Nov 29',away:'Commanders',as:0,home:'Cardinals',hs:0,status:'Live',clock:'Q1 10:55'},
- {day:'Sun Nov 29',away:'Raiders',as:null,home:'Browns',hs:null,status:'Not started',clock:'8:20 PM ET'},
- {day:'Mon Nov 30',away:'Panthers',as:null,home:'Bucs',hs:null,status:'Not started',clock:'8:15 PM ET'}
+ {day:'Sun Nov 29',away:'Patriots',as:35,home:'Chargers',hs:10,status:'Final'},
+ {day:'Sun Nov 29',away:'Seahawks',as:17,home:'49ers',hs:20,status:'Final'},
+ {day:'Sun Nov 29',away:'Commanders',as:27,home:'Cardinals',hs:17,status:'Final'},
+ {day:'Sun Nov 29',away:'Raiders',as:16,home:'Browns',hs:13,status:'Final'},
+ {day:'Mon Nov 30',away:'Panthers',as:38,home:'Bucs',hs:20,status:'Final'}
 ];
 const indexGames=(games,label)=>{const m={};games.forEach(g=>{[[g.away,g.as,g.home,g.hs,false],[g.home,g.hs,g.away,g.as,true]].forEach(([t,pts,opp,oppPts,home])=>{if(m[t])QA.push(`${label}: ${t} appears in more than one game.`);m[t]={pts,opp,oppPts,home,status:g.status,game:g};});});return m;};
 const week11ByTeam=indexGames(week11Games,'Week 11 scoreboard');
@@ -181,7 +181,7 @@ function render(){
  document.getElementById('noticeStatus').textContent=`Week 12: ${finalCount} of ${players.length} picks final, ${liveCount} in progress, ${nsCount} not started.`;
  document.getElementById('leader').textContent=leaders.map(p=>p.name).join(', ');
  document.getElementById('leadpts').textContent=lead;
- document.getElementById('leadgap').textContent=runnerUp?`Leads ${runnerUp.name} by ${lead-runnerUp.through12} · provisional`:'';
+ document.getElementById('leadgap').textContent=runnerUp?`Leads ${runnerUp.name} by ${lead-runnerUp.through12}${players.some(p=>p.w12pending)?' · provisional':''}`:'';
  document.getElementById('thirdpts').textContent=third;
  document.getElementById('thirdsub').textContent=`Top 3: ${sorted.slice(0,3).map(p=>p.name+' '+p.through12).join(' · ')}`;
  document.getElementById('scoredCount').textContent=`${finalCount} of ${players.length} final`;
@@ -260,7 +260,7 @@ function render(){
    return `<tr class="${p.name==='B. McIntire'||p.name==='S. McIntire'?'focus-row':''}"><td class="rank">${rank}</td><td class="name">${esc(p.name)}</td><td class="num">${entering(p,w)}</td><td><span class="badge current">${esc(p['w'+w])}</span></td><td class="num">${warn}</td><td class="num">${end}${w===12&&earned==null?'*':''}</td></tr>`;
   }).join('');
   const head=`<thead><tr><th>Entering rank</th><th>Participant</th><th>Entering Week ${w}</th><th>Week ${w} pick</th><th>Points gained</th><th>After Week ${w}</th></tr></thead>`;
-  return `<details class="history-toggle" ${w===12?'open':''}><summary>Week ${w} · 19 picks & standings${w===12?' · provisional':''}${w===11?' · final (official sheet totals)':''}</summary><div class="tablewrap historical-table"><table>${head}<tbody>${trs}</tbody></table></div>${w===12?'<p class="note">* Provisional: Week 12 game live or not yet started; shown at the official Week 11 total until final.</p>':''}${w===11?'<p class="note">Week 11 totals are the official pool-sheet figures. Every Week 11 gain matches the team\'s final score (S. McIntire and Enright: Bengals 20).</p>':''}${w===8?'<p class="note">Leonard: the Week 8 sheet lists 143, but the corrected entered total is 142 (125 + 17 in Week 7); Falcons added 0 in Week 8, leaving 142 entering Week 9.</p>':''}</details>`;
+  return `<details class="history-toggle" ${w===12?'open':''}><summary>Week ${w} · 19 picks & standings${w===12?(players.some(p=>p.w12pending)?' · provisional':' · final'):''}${w===11?' · final (official sheet totals)':''}</summary><div class="tablewrap historical-table"><table>${head}<tbody>${trs}</tbody></table></div>${w===12?'<p class="note">* Provisional: Week 12 game live or not yet started; shown at the official Week 11 total until final.</p>':''}${w===11?'<p class="note">Week 11 totals are the official pool-sheet figures. Every Week 11 gain matches the team\'s final score (S. McIntire and Enright: Bengals 20).</p>':''}${w===8?'<p class="note">Leonard: the Week 8 sheet lists 143, but the corrected entered total is 142 (125 + 17 in Week 7); Falcons added 0 in Week 8, leaving 142 entering Week 9.</p>':''}</details>`;
  }).join('');
  document.getElementById('featured').innerHTML=['B. McIntire','S. McIntire'].map(n=>{
   const p=players.find(x=>x.name===n);
