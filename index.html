@@ -24,9 +24,9 @@ details summary{cursor:pointer;font-weight:700;color:var(--accent)}details[open]
 .cards{grid-template-columns:repeat(4,1fr)}.live{color:#b45309;font-weight:700;font-size:12px}.elim{color:#b91c1c;font-weight:700;font-size:12px}.top3{display:inline-block;white-space:nowrap;margin-top:4px;padding:2px 6px;border-radius:999px;background:#fef3c7;color:#92400e;font-size:10px;font-weight:800;letter-spacing:.03em}.qa li{margin:2px 0}.impact{display:block;font-size:11px;font-weight:600;color:#475569;margin-top:3px}
 @media(max-width:700px){.cards,.featured-picks,.smallgrid{grid-template-columns:1fr}header{padding:20px}main{padding:12px}h1{font-size:25px}}
 </style></head><body>
-<header><h1>Total Points Pool</h1><p>Season leaderboard • single-use team tracker • Updated Mon, Dec 7, 2026, 9:28 PM ET · Week 13 in progress — standings provisional</p></header>
+<header><h1>Total Points Pool</h1><p>Season leaderboard • single-use team tracker • Updated Tue, Dec 8, 2026, 3:50 AM ET · Week 13 FINAL — all games complete</p></header>
 <main>
-<div class="notice"><strong>Week 13 standings — provisional; Monday night game in progress.</strong> Official totals through Week 12 come from the pool sheet. Week 13 points are added <b>only from FINAL games</b>; the six Seahawks picks (Cowboys @ Seahawks, Monday night) are pending and shown in the “Live” column for information only. Scores retrieved <span id="scoreStamp"></span>. <span id="noticeStatus"></span></div>
+<div class="notice"><strong>Week 13 standings — FINAL.</strong> All 14 Week 13 games are complete (last game: Seahawks 36, Cowboys 10 on Monday night). Official totals through Week 12 come from the pool sheet; Week 13 points are from final NFL scores. Scores retrieved <span id="scoreStamp"></span>. <span id="noticeStatus"></span></div>
 <div class="featured-picks" id="featured"></div>
 <div class="cards">
   <div class="card"><div class="label">Leader</div><div class="big" id="leader"></div><div class="sub" id="leadsub">Thru W12 + final W13 games</div></div>
@@ -56,7 +56,7 @@ const survivorWeek8=[{"name":"DiSarcina","pick":"Cowboys"},{"name":"S. McIntire"
 const survivorWeek9=[{"name":"Picardi","pick":"BYE"},{"name":"Bechta","pick":"Jaguars"},{"name":"O'Rourke","pick":"Chiefs"},{"name":"S. McIntire","pick":"Chiefs"},{"name":"Leonard","pick":"Chiefs"},{"name":"Morrison","pick":"49ers"}];
 const survivorPicks=[{"name":"Picardi","pick":"Jaguars"},{"name":"Bechta","pick":"Bills"},{"name":"O'Rourke","pick":"Jaguars"},{"name":"S. McIntire","pick":"Jaguars"},{"name":"Leonard","pick":"Jaguars"},{"name":"Morrison","pick":"Rams"}];
 const survivorWeek11=[{"name": "Picardi", "pick": "Chiefs"}, {"name": "Bechta", "pick": "Chiefs"}, {"name": "O'Rourke", "pick": "Bills"}, {"name": "S. McIntire", "pick": "Bills"}, {"name": "Leonard", "pick": "Bills"}, {"name": "Morrison", "pick": "Bills"}];
-const SCORE_UPDATE={stamp:'Mon, Dec 7, 2026 · 9:28 PM ET',source:'plaintextsports.com'};
+const SCORE_UPDATE={stamp:'Tue, Dec 8, 2026 · 3:50 AM ET',source:'plaintextsports.com'};
 const W12_SOURCE='Final scores from plaintextsports.com (all games confirmed final on NFL.com); Week 12 cumulative totals confirmed by the official Week 13 pool sheet';
 const W11_SOURCE='Final scores from plaintextsports.com (cross-checked with NFL.com and ESPN); Week 11 cumulative totals from the official pool sheet';
 const QA=[];      // discrepancies to flag (never auto-corrected)
@@ -188,7 +188,7 @@ const week13Games=[
  {day:'Sun Dec 6',away:'Panthers',as:17,home:'Vikings',hs:30,status:'Final'},
  {day:'Sun Dec 6',away:'Bills',as:24,home:'Patriots',hs:26,status:'Final'},
  {day:'Sun Dec 6',away:'Texans',as:10,home:'Steelers',hs:13,status:'Final'},
- {day:'Mon Dec 7',away:'Cowboys',as:10,home:'Seahawks',hs:27,status:'Live',clock:'Q2 4:03'}
+ {day:'Mon Dec 7',away:'Cowboys',as:10,home:'Seahawks',hs:36,status:'Final'}
 ];
 const week13ByTeam=indexGames(week13Games,'Week 13 scoreboard');
 const byeTeams13=allTeams.filter(t=>!week13ByTeam[t]);
