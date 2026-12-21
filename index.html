@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>NFL Total Points Pool — Week 14 and Survivor Pool #2</title>
+<title>NFL Total Points Pool — Week 15 and Survivor Pool #2</title>
 <style>
 :root{--ink:#14213d;--muted:#64748b;--line:#e2e8f0;--bg:#f6f8fb;--card:#fff;--accent:#0f766e;--accent-soft:#ccfbf1;--amber:#92400e;--light-amber:#fffbeb}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:#172033}
@@ -24,27 +24,27 @@ details summary{cursor:pointer;font-weight:700;color:var(--accent)}details[open]
 .cards{grid-template-columns:repeat(4,1fr)}.live{color:#b45309;font-weight:700;font-size:12px}.elim{color:#b91c1c;font-weight:700;font-size:12px}.top3{display:inline-block;white-space:nowrap;margin-top:4px;padding:2px 6px;border-radius:999px;background:#fef3c7;color:#92400e;font-size:10px;font-weight:800;letter-spacing:.03em}.qa li{margin:2px 0}.impact{display:block;font-size:11px;font-weight:600;color:#475569;margin-top:3px}
 @media(max-width:700px){.cards,.featured-picks,.smallgrid{grid-template-columns:1fr}header{padding:20px}main{padding:12px}h1{font-size:25px}}
 </style></head><body>
-<header><h1>Total Points Pool</h1><p>Season leaderboard • single-use team tracker • Updated Mon, Dec 21, 2026, 7:00 AM ET · Week 14 FINAL — all games complete</p></header>
+<header><h1>Total Points Pool</h1><p>Season leaderboard • single-use team tracker • Updated Mon, Dec 21, 2026, 7:55 AM ET · Week 15: all 19 picks final · Patriots @ Chiefs (no picks) tonight</p></header>
 <main>
-<div class="notice"><strong>Week 14 standings — FINAL.</strong> All 15 Week 14 games are complete (last game: Jaguars 27, Steelers 9 on Monday night). Official totals through Week 13 come from the pool sheet; Week 14 points are from final NFL scores. Scores retrieved <span id="scoreStamp"></span>. <span id="noticeStatus"></span></div>
+<div class="notice"><strong>Week 15 — every pool pick is final.</strong> Official totals through Week 14 come from the pool sheet; Week 15 points are added only from FINAL games. The one remaining game, Patriots @ Chiefs (Mon 8:15 PM ET), has no Total Points or Survivor #2 picks, so these standings will not change. They become official once the Week 16 sheet confirms them. Scores retrieved <span id="scoreStamp"></span>. <span id="noticeStatus"></span></div>
 <div class="featured-picks" id="featured"></div>
 <div class="cards">
-  <div class="card"><div class="label">Leader</div><div class="big" id="leader"></div><div class="sub" id="leadsub">Thru W13 + final W14 games</div></div>
+  <div class="card"><div class="label">Leader</div><div class="big" id="leader"></div><div class="sub" id="leadsub">Thru W14 + final W15 games</div></div>
   <div class="card"><div class="label">Leader's points</div><div class="big" id="leadpts"></div><div class="sub" id="leadgap"></div></div>
   <div class="card"><div class="label">3rd place · last payout spot</div><div class="big" id="thirdpts"></div><div class="sub" id="thirdsub"></div></div>
-  <div class="card"><div class="label">Week 14 scoring status</div><div class="big" id="scoredCount"></div><div class="sub" id="pendingSub"></div></div>
+  <div class="card"><div class="label">Week 15 scoring status</div><div class="big" id="scoredCount"></div><div class="sub" id="pendingSub"></div></div>
 </div>
 <div class="tablewrap"><table>
-<thead><tr><th>Rank</th><th>Participant</th><th>Total<br>W13 + Final W14</th><th>Live<br>Provisional</th><th>Behind<br>Leader</th><th>Behind<br>3rd</th><th>Official<br>Thru W13</th><th>Week 14 Pick · Pts</th><th>Teams Used / Selected</th><th>Teams Available</th><th>History</th></tr></thead>
+<thead><tr><th>Rank</th><th>Participant</th><th>Total<br>W14 + Final W15</th><th>Live<br>Provisional</th><th>Behind<br>Leader</th><th>Behind<br>3rd</th><th>Official<br>Thru W14</th><th>Week 15 Pick · Pts</th><th>Teams Used / Selected</th><th>Teams Available</th><th>History</th></tr></thead>
 <tbody id="body"></tbody></table></div>
-<div class="weekbox"><div class="label">Week 14 Total Points Pick Popularity</div><div class="pop" id="pop"></div><p class="note">All 19 Week 14 picks are listed. Totals include Week 14 points only for FINAL games; live and not-started picks are pending.</p></div>
-<div class="weekbox"><div class="label">Week 14 NFL Scoreboard · games affecting the pools</div><div class="pop" id="w14board"></div><p class="note" id="boardnote"></p><details class="history-toggle"><summary>Week 13 NFL scoreboard (archived)</summary><div class="pop" id="w11board"></div><p class="note" id="w11note"></p></details></div>
-<div class="weekbox"><div class="label">Weeks 7–14 · Pick & Points History</div><p class="note">For each week, the starting score is from that week's handwritten sheet. Points earned are the difference to the next photographed standings sheet. Expand each week for all 19 participants.</p>
+<div class="weekbox"><div class="label">Week 15 Total Points Pick Popularity</div><div class="pop" id="pop"></div><p class="note">All 19 Week 15 picks are listed. Totals include Week 15 points only for FINAL games; live and not-started picks are pending.</p></div>
+<div class="weekbox"><div class="label">Week 15 NFL Scoreboard · games affecting the pools</div><div class="pop" id="w15board"></div><p class="note" id="boardnote"></p><details class="history-toggle"><summary>Week 14 NFL scoreboard (archived)</summary><div class="pop" id="w11board"></div><p class="note" id="w11note"></p></details></div>
+<div class="weekbox"><div class="label">Weeks 7–15 · Pick & Points History</div><p class="note">For each week, the starting score is from that week's handwritten sheet. Points earned are the difference to the next photographed standings sheet. Expand each week for all 19 participants.</p>
 <div id="historicalWeeks"></div></div>
-<div class="weekbox" id="survivorSection"><div class="label">Survivor Pool #2 · Complete recorded pick tracker</div><p class="note">17 opening-round picks plus the reported Week 8, 9, 10, 11, 12, 13 and 14 selections. <b>Week 11 results:</b> Bills beat the Dolphins 26–9 and Chiefs beat the Cardinals 34–7, so all six Week 11 entries advanced. <b>Week 12:</b> Picardi and O'Rourke eliminated (Cowboys lost 39–38 to the Eagles); 4 advanced. <b>Week 13:</b> all four advanced (Broncos 41–10, Lions 20–12). <b>Week 14:</b> <span id="survivorW14Summary"></span> The opening photo is not labeled with an NFL week number; it precedes the Week 8 sheet and is shown as <b>Opening round</b>. A dash means the pick was not provided, <b>not</b> that the participant was eliminated. Survivor picks do not affect Total Points standings.</p><div class="pop" id="survivorCounts"></div><div id="survivorTracker"></div><h3 class="sectionhead">Round-by-round sheets</h3><div id="survivorHistory"></div></div>
+<div class="weekbox" id="survivorSection"><div class="label">Survivor Pool #2 · Complete recorded pick tracker</div><p class="note">17 opening-round picks plus the reported Week 8, 9, 10, 11, 12, 13, 14 and 15 selections. <b>Week 11 results:</b> Bills beat the Dolphins 26–9 and Chiefs beat the Cardinals 34–7, so all six Week 11 entries advanced. <b>Week 12:</b> Picardi and O'Rourke eliminated (Cowboys lost 39–38 to the Eagles); 4 advanced. <b>Week 13:</b> all four advanced (Broncos 41–10, Lions 20–12). <b>Week 14:</b> all four advanced with the Bears (29–23). <b>Week 15:</b> <span id="survivorW15Summary"></span> The opening photo is not labeled with an NFL week number; it precedes the Week 8 sheet and is shown as <b>Opening round</b>. A dash means the pick was not provided, <b>not</b> that the participant was eliminated. Survivor picks do not affect Total Points standings.</p><div class="pop" id="survivorCounts"></div><div id="survivorTracker"></div><h3 class="sectionhead">Round-by-round sheets</h3><div id="survivorHistory"></div></div>
 <div class="weekbox"><div class="label">Prior Week 6 Results (archived)</div><details><summary>See Week 6 recorded scores</summary><div class="pop" id="week6scores"></div></details><p class="note">Week 1–6 selections carried forward from the preceding HTML file. Week 7–10 choices have been transcribed from the supplied week-by-week photos; scores calculated as the differences between successive handwritten standings.</p></div>
 <p class="note"><b>Data-quality note:</b> <strong>Leonard correction:</strong> Week 8 handwritten entry reads 143, but 142 is used as the corrected Week 8 entering total, consistent with 125 through Week 6 + 17 from Packers in Week 7; his Falcons pick adds 0 in Week 8, leaving 142 entering Week 9. The original 143 remains acknowledged here. <strong>Duplicate pick warning:</strong> the inherited history records Chiefs for Boli in both Weeks 3 and 6; check the original sheet. The 32-team availability tracker excludes all recorded Weeks 1–12 picks, including pending Week 12 selections. <strong>Week 11 scoring:</strong> team points come from final NFL scores (plaintextsports.com, cross-checked with NFL.com and ESPN); unfinished games are never counted. <strong>Week 12 scoring:</strong> the Week 11 cumulative totals from the pool sheet are the fixed baseline; Week 12 points are looked up once per pick from the Week 12 scoreboard and only FINAL games count, so re-running an update cannot add Week 12 points twice.</p>
-<div class="weekbox"><div class="label">Week 14 data checks &amp; discrepancies</div><ul class="note qa" id="qaList"></ul></div>
+<div class="weekbox"><div class="label">Week 15 data checks &amp; discrepancies</div><ul class="note qa" id="qaList"></ul></div>
 </main>
 <script>
 'use strict';
@@ -56,7 +56,8 @@ const survivorWeek8=[{"name":"DiSarcina","pick":"Cowboys"},{"name":"S. McIntire"
 const survivorWeek9=[{"name":"Picardi","pick":"BYE"},{"name":"Bechta","pick":"Jaguars"},{"name":"O'Rourke","pick":"Chiefs"},{"name":"S. McIntire","pick":"Chiefs"},{"name":"Leonard","pick":"Chiefs"},{"name":"Morrison","pick":"49ers"}];
 const survivorPicks=[{"name":"Picardi","pick":"Jaguars"},{"name":"Bechta","pick":"Bills"},{"name":"O'Rourke","pick":"Jaguars"},{"name":"S. McIntire","pick":"Jaguars"},{"name":"Leonard","pick":"Jaguars"},{"name":"Morrison","pick":"Rams"}];
 const survivorWeek11=[{"name": "Picardi", "pick": "Chiefs"}, {"name": "Bechta", "pick": "Chiefs"}, {"name": "O'Rourke", "pick": "Bills"}, {"name": "S. McIntire", "pick": "Bills"}, {"name": "Leonard", "pick": "Bills"}, {"name": "Morrison", "pick": "Bills"}];
-const SCORE_UPDATE={stamp:'Mon, Dec 21, 2026 · 7:00 AM ET',source:'plaintextsports.com (Sunday games earlier confirmed on ESPN and NFL.com)'};
+const SCORE_UPDATE={stamp:'Mon, Dec 21, 2026 · 7:55 AM ET',source:'plaintextsports.com'};
+const W14_SOURCE='Final scores from plaintextsports.com (Sunday games also confirmed on ESPN and NFL.com); Week 14 cumulative totals confirmed by the official Week 15 pool sheet';
 const W13_SOURCE='Final scores from plaintextsports.com; Week 13 cumulative totals confirmed by the official Week 14 pool sheet';
 const W12_SOURCE='Final scores from plaintextsports.com (all games confirmed final on NFL.com); Week 12 cumulative totals confirmed by the official Week 13 pool sheet';
 const W11_SOURCE='Final scores from plaintextsports.com (cross-checked with NFL.com and ESPN); Week 11 cumulative totals from the official pool sheet';
@@ -156,7 +157,7 @@ const survivorWeek11Results={"Bills":{advanced:true,result:'W 26–9 vs Dolphins
 const survivorWeek12=[{"name":"Picardi","pick":"Cowboys"},{"name":"Bechta","pick":"Commanders"},{"name":"O'Rourke","pick":"Cowboys"},{"name":"S. McIntire","pick":"Commanders"},{"name":"Leonard","pick":"Bengals"},{"name":"Morrison","pick":"Bengals"}];
 // Pool rules on file: a loss eliminates; picks are single-use; BYE entries are preserved as recorded.
 // No tie rule is recorded in this tracker, so a tie is flagged for the commissioner rather than decided here.
-const survivorOutcome=(team,byTeam=week14ByTeam,wk=14)=>{const t=byTeam[team];if(!t)return{state:'pending',label:`no Week ${wk} game found`};const where=t.home?'vs':'@';
+const survivorOutcome=(team,byTeam=week15ByTeam,wk=15)=>{const t=byTeam[team];if(!t)return{state:'pending',label:`no Week ${wk} game found`};const where=t.home?'vs':'@';
  if(t.status==='Final'){if(t.pts>t.oppPts)return{state:'advanced',label:`W ${t.pts}–${t.oppPts} ${where} ${t.opp}`};if(t.pts<t.oppPts)return{state:'eliminated',label:`L ${t.pts}–${t.oppPts} ${where} ${t.opp}`};return{state:'tie',label:`T ${t.pts}–${t.oppPts} ${where} ${t.opp} · tie rule not on file — commissioner ruling needed`};}
  if(t.status==='Live')return{state:'pending',label:`LIVE ${t.game.clock}: ${t.pts}–${t.oppPts} ${where} ${t.opp}`};
  return{state:'pending',label:`${t.game.day} ${t.game.clock} ${where} ${t.opp}`};};
@@ -263,42 +264,94 @@ players.forEach(p=>{
 });
 const survivorWeek14=[{"name":"Bechta","pick":"Bears"},{"name":"S. McIntire","pick":"Bears"},{"name":"Morrison","pick":"Bears"},{"name":"Leonard","pick":"Bears"}];
 
+// ===== WEEK 15 =====
+// Week 14 totals are FINAL and confirmed by the Week 15 pool sheet. Week 15 is the current week.
+const week15Sheet=[
+ ["B. McIntire",503,"Rams"],["Rollins",490,"Broncos"],["Domski",420,"Packers"],["S. McIntire",417,"Broncos"],
+ ["Bechta",398,"Buccaneers"],["Susi",397,"Commanders"],["Morrison",395,"Panthers"],["DiSarcina",389,"Seahawks"],
+ ["Poovakad",388,"Commanders"],["O'Rourke",375,"Seahawks"],["Guccione",370,"Seahawks"],["Smith",368,"Cowboys"],
+ ["Rozynak",368,"Broncos"],["Enright",359,"Broncos"],["Picardi",344,"Seahawks"],["Boli",339,"Colts"],
+ ["McGowan",337,"Rams"],["Sandman",291,"Bears"],["Leonard",277,"Seahawks"]
+];
+const officialThrough14={};const week15Picks={};
+week15Sheet.forEach(([raw,total,team])=>{const name=NAME_ALIASES[raw]||raw;
+ if(!players.some(p=>p.name===name))QA.push(`“${raw}” on the Week 15 sheet does not match any existing participant.`);
+ officialThrough14[name]=total;week15Picks[name]=TEAM_ALIASES[team]||team;});
+const week15Games=[
+ {day:'Thu Dec 17',away:'49ers',as:31,home:'Chargers',hs:21,status:'Final'},
+ {day:'Sat Dec 19',away:'Seahawks',as:25,home:'Eagles',hs:17,status:'Final'},
+ {day:'Sat Dec 19',away:'Bears',as:28,home:'Bills',hs:34,status:'Final'},
+ {day:'Sun Dec 20',away:'Bengals',as:20,home:'Panthers',hs:45,status:'Final'},
+ {day:'Sun Dec 20',away:'Dolphins',as:7,home:'Packers',hs:28,status:'Final'},
+ {day:'Sun Dec 20',away:'Jaguars',as:16,home:'Texans',hs:10,status:'Final'},
+ {day:'Sun Dec 20',away:'Browns',as:13,home:'Giants',hs:21,status:'Final'},
+ {day:'Sun Dec 20',away:'Ravens',as:13,home:'Steelers',hs:13,status:'Final',note:'Tie (OT)'},
+ {day:'Sun Dec 20',away:'Saints',as:32,home:'Bucs',hs:20,status:'Final'},
+ {day:'Sun Dec 20',away:'Colts',as:14,home:'Titans',hs:20,status:'Final'},
+ {day:'Sun Dec 20',away:'Falcons',as:22,home:'Commanders',hs:21,status:'Final'},
+ {day:'Sun Dec 20',away:'Jets',as:35,home:'Cardinals',hs:14,status:'Final'},
+ {day:'Sun Dec 20',away:'Cowboys',as:23,home:'Rams',hs:30,status:'Final'},
+ {day:'Sun Dec 20',away:'Broncos',as:31,home:'Raiders',hs:30,status:'Final'},
+ {day:'Sun Dec 20',away:'Lions',as:27,home:'Vikings',hs:24,status:'Final'},
+ {day:'Mon Dec 21',away:'Patriots',as:null,home:'Chiefs',hs:null,status:'Not started',clock:'8:15 PM ET'}
+];
+const week15ByTeam=indexGames(week15Games,'Week 15 scoreboard');
+const byeTeams15=allTeams.filter(t=>!week15ByTeam[t]);
+players.forEach(p=>{
+ const off=officialThrough14[p.name];
+ if(off!=null&&off!==p.through14)QA.push(`${p.name}: Week 15 sheet shows ${off} after Week 14, but Week 13 total + Week 14 score = ${p.through14}. Sheet total kept.`);
+ if(off!=null){p.w14pts=off-p.through13;p.through14=off;}
+ p.w14pending=false;
+ p.w15=week15Picks[p.name]||null;
+ if(p.w15){for(let w=1;w<=14;w++){if(p['w'+w]===p.w15)QA.push(`${p.name}: Week 15 pick ${p.w15} was already used in Week ${w} (single-use rule).`);}}
+ const t=p.w15?week15ByTeam[p.w15]:null;
+ if(p.w15&&!t)QA.push(`${p.name}: ${p.w15} has no Week 15 game on the scoreboard.`);
+ p.w15status=t?t.status:'Not started';
+ p.w15final=(t&&t.status==='Final')?t.pts:null;
+ p.w15livePts=(t&&t.status==='Live')?t.pts:null;
+ p.w15pts=p.w15final;
+ p.w15pending=p.w15final==null;
+ p.through15=p.through14+(p.w15final??0);
+ p.live15=p.through14+(p.w15final??p.w15livePts??0);
+});
+const survivorWeek15=[{"name":"Bechta","pick":"Packers"},{"name":"S. McIntire","pick":"Packers"},{"name":"Morrison","pick":"Packers"},{"name":"Leonard","pick":"49ers"}];
+
 const gameLabel=g=>g.status==='Not started'?`${g.away} @ ${g.home} · ${g.day} ${g.clock}`:`${g.away} ${g.as??'—'} @ ${g.home} ${g.hs??'—'}`;
 const statusTag=g=>g.status==='Final'?(g.note==='OT'?'FINAL/OT':'FINAL'):g.status==='Live'?'LIVE '+g.clock:'NOT STARTED';
-const pendingNote=p=>{const t=week14ByTeam[p.w14];if(!t)return 'not started';const g=t.game;return g.status==='Live'?`LIVE ${g.clock} · ${t.pts}–${t.oppPts}`:`${g.day} ${g.clock||''}`.trim();};
+const pendingNote=p=>{const t=week15ByTeam[p.w15];if(!t)return 'not started';const g=t.game;return g.status==='Live'?`LIVE ${g.clock} · ${t.pts}–${t.oppPts}`:`${g.day} ${g.clock||''}`.trim();};
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
-const CUR=14;
+const CUR=15;
 function render(){
- const sorted=[...players].sort((a,b)=>b.through14-a.through14||a.name.localeCompare(b.name));
- const lead=sorted[0].through14;
- const rankOf={};{let r=0,l=null;sorted.forEach((p,i)=>{if(p.through14!==l){r=i+1;l=p.through14;}rankOf[p.name]=r;});}
- const liveSorted=[...players].sort((a,b)=>b.live14-a.live14||a.name.localeCompare(b.name));
- const liveRank={};{let r=0,l=null;liveSorted.forEach((p,i)=>{if(p.live14!==l){r=i+1;l=p.live14;}liveRank[p.name]=r;});}
- const liveLead=liveSorted[0].live14;
- const third=sorted[2].through14;
- const leaders=sorted.filter(p=>p.through14===lead);
- const runnerUp=sorted.find(p=>p.through14<lead);
- const finalCount=players.filter(p=>!p.w14pending).length;
- const liveCount=players.filter(p=>p.w14status==='Live').length;
- const nsCount=players.filter(p=>p.w14status==='Not started').length;
+ const sorted=[...players].sort((a,b)=>b.through15-a.through15||a.name.localeCompare(b.name));
+ const lead=sorted[0].through15;
+ const rankOf={};{let r=0,l=null;sorted.forEach((p,i)=>{if(p.through15!==l){r=i+1;l=p.through15;}rankOf[p.name]=r;});}
+ const liveSorted=[...players].sort((a,b)=>b.live15-a.live15||a.name.localeCompare(b.name));
+ const liveRank={};{let r=0,l=null;liveSorted.forEach((p,i)=>{if(p.live15!==l){r=i+1;l=p.live15;}liveRank[p.name]=r;});}
+ const liveLead=liveSorted[0].live15;
+ const third=sorted[2].through15;
+ const leaders=sorted.filter(p=>p.through15===lead);
+ const runnerUp=sorted.find(p=>p.through15<lead);
+ const finalCount=players.filter(p=>!p.w15pending).length;
+ const liveCount=players.filter(p=>p.w15status==='Live').length;
+ const nsCount=players.filter(p=>p.w15status==='Not started').length;
  document.getElementById('scoreStamp').textContent=`${SCORE_UPDATE.stamp} from ${SCORE_UPDATE.source}`;
- document.getElementById('noticeStatus').textContent=`Week 14: ${finalCount} of ${players.length} picks final, ${liveCount} in progress, ${nsCount} not started.`;
+ document.getElementById('noticeStatus').textContent=`Week 15: ${finalCount} of ${players.length} picks final, ${liveCount} in progress, ${nsCount} not started.`;
  document.getElementById('leader').textContent=leaders.map(p=>p.name).join(', ');
  document.getElementById('leadpts').textContent=lead;
- document.getElementById('leadgap').textContent=runnerUp?`Leads ${runnerUp.name} by ${lead-runnerUp.through14}${players.some(p=>p.w14pending)?' · provisional':''}`:'';
+ document.getElementById('leadgap').textContent=runnerUp?`Leads ${runnerUp.name} by ${lead-runnerUp.through15}${players.some(p=>p.w15pending)?' · provisional':''}`:'';
  document.getElementById('thirdpts').textContent=third;
- document.getElementById('thirdsub').textContent=`Top 3: ${sorted.slice(0,3).map(p=>p.name+' '+p.through14).join(' · ')}`;
+ document.getElementById('thirdsub').textContent=`Top 3: ${sorted.slice(0,3).map(p=>p.name+' '+p.through15).join(' · ')}`;
  document.getElementById('scoredCount').textContent=`${finalCount} of ${players.length} final`;
- const pend=players.filter(p=>p.w14pending);
- document.getElementById('pendingSub').textContent=pend.length?`${liveCount} live · ${nsCount} not started · pending teams: ${[...new Set(pend.map(p=>p.w14))].join(', ')}`:'All Week 14 picks final';
- // Week 14 scoreboard with pool impact
- const tpBy={};players.forEach(p=>{(tpBy[p.w14]=tpBy[p.w14]||[]).push(p.name);});
- const spBy={};survivorWeek14.forEach(p=>{(spBy[p.pick]=spBy[p.pick]||[]).push(p.name);});
+ const pend=players.filter(p=>p.w15pending);
+ document.getElementById('pendingSub').textContent=pend.length?`${liveCount} live · ${nsCount} not started · pending teams: ${[...new Set(pend.map(p=>p.w15))].join(', ')}`:'All Week 15 picks final';
+ // Week 15 scoreboard with pool impact
+ const tpBy={};players.forEach(p=>{(tpBy[p.w15]=tpBy[p.w15]||[]).push(p.name);});
+ const spBy={};survivorWeek15.forEach(p=>{(spBy[p.pick]=spBy[p.pick]||[]).push(p.name);});
  const impact=g=>{const parts=[];[g.away,g.home].forEach(t=>{if(tpBy[t])parts.push(`TP ${t}: ${tpBy[t].join(', ')}`);if(spBy[t])parts.push(`SP2 ${t}: ${spBy[t].join(', ')}`);});return parts.length?`<span class="impact">${esc(parts.join(' · '))}</span>`:'';};
- document.getElementById('w14board').innerHTML=week14Games.map(g=>`<span>${esc(gameLabel(g))} · <b>${esc(statusTag(g))}</b>${impact(g)}</span>`).join('');
- document.getElementById('boardnote').textContent=`Retrieved ${SCORE_UPDATE.stamp} from ${SCORE_UPDATE.source}. Live and not-started games are never counted in official totals. TP = Total Points pick; SP2 = Survivor Pool #2 pick.${byeTeams14.length?' Teams on bye: '+byeTeams14.join(', ')+'.':' No teams on bye in Week 14.'}`;
- document.getElementById('w11board').innerHTML=week13Games.map(g=>`<span>${esc(gameLabel(g))} · <b>${esc(statusTag(g))}</b></span>`).join('');
- document.getElementById('w11note').textContent=W13_SOURCE+'.';
+ document.getElementById('w15board').innerHTML=week15Games.map(g=>`<span>${esc(gameLabel(g))} · <b>${esc(statusTag(g))}</b>${impact(g)}</span>`).join('');
+ document.getElementById('boardnote').textContent=`Retrieved ${SCORE_UPDATE.stamp} from ${SCORE_UPDATE.source}. Live and not-started games are never counted in official totals. TP = Total Points pick; SP2 = Survivor Pool #2 pick.${byeTeams15.length?' Teams on bye: '+byeTeams15.join(', ')+'.':' No teams on bye in Week 15.'}`;
+ document.getElementById('w11board').innerHTML=week14Games.map(g=>`<span>${esc(gameLabel(g))} · <b>${esc(statusTag(g))}</b></span>`).join('');
+ document.getElementById('w11note').textContent=W14_SOURCE+'.';
  document.getElementById('body').innerHTML=sorted.map(p=>{
   const rank=rankOf[p.name];
   const picks=[];for(let w=1;w<=CUR;w++){if(p['w'+w])picks.push({week:w,team:p['w'+w],points:p['w'+w+'pts']});}
@@ -308,88 +361,91 @@ function render(){
   const usedLabel=picks.map(x=>`<span class="badge ${x.week===CUR?'current':''}">${esc(x.team)} · W${x.week}</span>`).join('');
   const remaining=eligible?`<details><summary>${available.length} remaining · recorded</summary><div class="avail">${esc(available.join(' · '))}</div></details>`:
    `<details><summary>Unverified</summary><div class="avail"><b>Weeks 7–10 are missing.</b> These teams do not appear in the recorded Weeks 1–6 or Week 10; some may have been selected in the missing weeks:<br>${esc(available.join(' · '))}</div></details>`;
-  const hist=picks.map(x=>`W${x.week}: ${esc(x.team)} — ${x.points==null?(x.week===CUR?(p.w14status==='Live'?esc(pendingNote(p))+' (not counted)':'pending — not started'):'pick logged; points not scored'):x.points+' pts'}`).join('<br>');
-  const pickCell=p.w14pending?`<span class="badge">${esc(p.w14)} · ${p.w14status==='Live'?'live':'pending'}</span><div class="${p.w14status==='Live'?'live':'unconfirmed'}">${esc(pendingNote(p))}</div>`:`<span class="badge current">${esc(p.w14)} · +${p.w14pts}</span><div class="complete">Final</div>`;
-  return `<tr class="${p.name==='B. McIntire'||p.name==='S. McIntire'?'focus-row':''}"><td class="rank">${rank}${rank<=3?'<div class="top3">TOP 3</div>':''}</td><td class="name">${esc(p.name)}</td><td class="num">${p.through14}${p.w14pending?'<div class="unconfirmed">provisional</div>':''}</td><td class="num">${p.live14}<div class="tiny">live rank ${liveRank[p.name]}${liveLead===p.live14?' · lead':' · -'+(liveLead-p.live14)}</div></td><td class="num">${lead===p.through14?'—':'-'+(lead-p.through14)}</td><td class="num">${p.through14>=third?'—':'-'+(third-p.through14)}</td><td class="num">${p.through13}</td><td>${pickCell}</td><td>${usedLabel}</td><td>${remaining}</td><td><details><summary>View</summary><div class="avail">${hist}<br><strong>Official total through W12: ${p.through12}</strong><br><strong>Official total through W13: ${p.through13}</strong><br><strong>Total with final W14 games: ${p.through14}${p.w14pending?' (provisional — W14 pending)':''}</strong></div></details></td></tr>`;
+  const hist=picks.map(x=>`W${x.week}: ${esc(x.team)} — ${x.points==null?(x.week===CUR?(p.w15status==='Live'?esc(pendingNote(p))+' (not counted)':'pending — not started'):'pick logged; points not scored'):x.points+' pts'}`).join('<br>');
+  const pickCell=p.w15pending?`<span class="badge">${esc(p.w15)} · ${p.w15status==='Live'?'live':'pending'}</span><div class="${p.w15status==='Live'?'live':'unconfirmed'}">${esc(pendingNote(p))}</div>`:`<span class="badge current">${esc(p.w15)} · +${p.w15pts}</span><div class="complete">Final</div>`;
+  return `<tr class="${p.name==='B. McIntire'||p.name==='S. McIntire'?'focus-row':''}"><td class="rank">${rank}${rank<=3?'<div class="top3">TOP 3</div>':''}</td><td class="name">${esc(p.name)}</td><td class="num">${p.through15}${p.w15pending?'<div class="unconfirmed">provisional</div>':''}</td><td class="num">${p.live15}<div class="tiny">live rank ${liveRank[p.name]}${liveLead===p.live15?' · lead':' · -'+(liveLead-p.live15)}</div></td><td class="num">${lead===p.through15?'—':'-'+(lead-p.through15)}</td><td class="num">${p.through15>=third?'—':'-'+(third-p.through15)}</td><td class="num">${p.through14}</td><td>${pickCell}</td><td>${usedLabel}</td><td>${remaining}</td><td><details><summary>View</summary><div class="avail">${hist}<br><strong>Official total through W13: ${p.through13}</strong><br><strong>Official total through W14: ${p.through14}</strong><br><strong>Total with final W15 games: ${p.through15}${p.w15pending?' (provisional — W15 pending)':''}</strong></div></details></td></tr>`;
  }).join('');
- const counts={};players.forEach(p=>counts[p.w14]=(counts[p.w14]||0)+1);
- document.getElementById('pop').innerHTML=Object.entries(counts).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).map(([t,n])=>{const g=week14ByTeam[t];const st=g?(g.status==='Final'?`FINAL ${g.pts}`:g.status==='Live'?`LIVE ${g.pts}`:'not started'):'';return `<span><b>${esc(t)}</b> ${n} ${n===1?'pick':'picks'} <span class="tiny">· ${esc(st)}</span></span>`;}).join('');
+ const counts={};players.forEach(p=>counts[p.w15]=(counts[p.w15]||0)+1);
+ document.getElementById('pop').innerHTML=Object.entries(counts).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).map(([t,n])=>{const g=week15ByTeam[t];const st=g?(g.status==='Final'?`FINAL ${g.pts}`:g.status==='Live'?`LIVE ${g.pts}`:'not started'):'';return `<span><b>${esc(t)}</b> ${n} ${n===1?'pick':'picks'} <span class="tiny">· ${esc(st)}</span></span>`;}).join('');
  document.getElementById('week6scores').innerHTML=[...players].sort((a,b)=>b.w6pts-a.w6pts).map(p=>`<span>${esc(p.name)}: ${esc(p.w6)} ${p.w6pts}</span>`).join('');
  const orderedNames=arr=>[...arr].sort((a,b)=>a.name.localeCompare(b.name));
  // Survivor Pool #2 is a distinct contest: do not mix its burned teams with Total Points.
- const survivorRounds=[['Opening round',survivorOpening],['Week 8',survivorWeek8],['Week 9',survivorWeek9],['Week 10',survivorPicks],['Week 11',survivorWeek11],['Week 12',survivorWeek12],['Week 13',survivorWeek13],['Week 14',survivorWeek14]];
- const W11I=4,W12I=5,W13I=6,W14I=7;
+ const survivorRounds=[['Opening round',survivorOpening],['Week 8',survivorWeek8],['Week 9',survivorWeek9],['Week 10',survivorPicks],['Week 11',survivorWeek11],['Week 12',survivorWeek12],['Week 13',survivorWeek13],['Week 14',survivorWeek14],['Week 15',survivorWeek15]];
+ const W11I=4,W12I=5,W13I=6,W14I=7,W15I=8;
  const w12Res=Object.fromEntries(survivorWeek12.map(p=>[p.name,survivorOutcome(p.pick,week12ByTeam,12)]));
  const w12Alive=survivorWeek12.filter(p=>w12Res[p.name].state==='advanced');
  const w13Res=Object.fromEntries(survivorWeek13.map(p=>[p.name,survivorOutcome(p.pick,week13ByTeam,13)]));
  const w13Alive=survivorWeek13.filter(p=>w13Res[p.name].state==='advanced');
+ const w14Res=Object.fromEntries(survivorWeek14.map(p=>[p.name,survivorOutcome(p.pick,week14ByTeam,14)]));
+ const w14Alive=survivorWeek14.filter(p=>w14Res[p.name].state==='advanced');
  const survivorNames=survivorOpening.map(p=>p.name);
  const reportedByRound=survivorRounds.map(([label,rows])=>Object.fromEntries(rows.map(p=>[p.name,p.pick])));
- const onLatest=new Set(survivorWeek14.map(p=>p.name));
- survivorWeek14.forEach(p=>{if(!survivorNames.includes(p.name))QA.push(`Survivor: ${p.name} is not in the Survivor Pool #2 records.`);reportedByRound.slice(0,W14I).forEach((r,i)=>{if(r[p.name]===p.pick)QA.push(`Survivor: ${p.name} already used ${p.pick} (${survivorRounds[i][0]}).`);});});
- w13Alive.forEach(p=>{if(!onLatest.has(p.name))QA.push(`Survivor: ${p.name} was alive after Week 13 but has no Week 14 pick.`);});
- const w14Out=Object.fromEntries(survivorWeek14.map(p=>[p.name,survivorOutcome(p.pick)]));
- const elim=survivorWeek14.filter(p=>w14Out[p.name].state==='eliminated');
- const pendingS=survivorWeek14.filter(p=>w14Out[p.name].state==='pending');
- const ties=survivorWeek14.filter(p=>w14Out[p.name].state==='tie');
- const alive=survivorWeek14.filter(p=>w14Out[p.name].state!=='eliminated');
+ const onLatest=new Set(survivorWeek15.map(p=>p.name));
+ survivorWeek15.forEach(p=>{if(!survivorNames.includes(p.name))QA.push(`Survivor: ${p.name} is not in the Survivor Pool #2 records.`);reportedByRound.slice(0,W15I).forEach((r,i)=>{if(r[p.name]===p.pick)QA.push(`Survivor: ${p.name} already used ${p.pick} (${survivorRounds[i][0]}).`);});});
+ w14Alive.forEach(p=>{if(!onLatest.has(p.name))QA.push(`Survivor: ${p.name} was alive after Week 14 but has no Week 15 pick.`);});
+ const w15Out=Object.fromEntries(survivorWeek15.map(p=>[p.name,survivorOutcome(p.pick)]));
+ const elim=survivorWeek15.filter(p=>w15Out[p.name].state==='eliminated');
+ const pendingS=survivorWeek15.filter(p=>w15Out[p.name].state==='pending');
+ const ties=survivorWeek15.filter(p=>w15Out[p.name].state==='tie');
+ const alive=survivorWeek15.filter(p=>w15Out[p.name].state!=='eliminated');
  ties.forEach(p=>QA.push(`Survivor: ${p.name}'s ${p.pick} game ended in a tie — no tie rule on file; commissioner ruling needed.`));
  const w11Advanced=survivorWeek11.filter(p=>survivorWeek11Results[p.pick]&&survivorWeek11Results[p.pick].advanced);
- document.getElementById('survivorW14Summary').textContent=`${alive.length} of ${survivorWeek14.length} still alive${pendingS.length?` (${pendingS.length} pending)`:''}${elim.length?`; eliminated: ${elim.map(p=>p.name+' ('+p.pick+' '+w14Out[p.name].label+')').join(', ')}`:''}.`;
- const survivorOrder=[...survivorNames].sort((a,b)=>(onLatest.has(b)?1:0)-(onLatest.has(a)?1:0)||(w13Res[b]?1:0)-(w13Res[a]?1:0)||(w12Res[b]?1:0)-(w12Res[a]?1:0)||((w14Out[a]?.state==='eliminated')?1:0)-((w14Out[b]?.state==='eliminated')?1:0)||a.localeCompare(b));
- document.getElementById('survivorCounts').innerHTML=survivorRounds.map(([label,rows])=>`<span><b>${esc(label)}:</b> ${rows.length} reported</span>`).join('')+`<span class="pick-history"><b>Week 13 result:</b>&nbsp;${w13Alive.length} of ${survivorWeek13.length} advanced</span><span><b>Week 14:</b> ${alive.length} alive · ${pendingS.length} pending · ${elim.length} eliminated</span><span><b>Remaining survivors:</b> ${alive.length}</span>`;
+ document.getElementById('survivorW15Summary').textContent=`${alive.length} of ${survivorWeek15.length} still alive${pendingS.length?` (${pendingS.length} pending)`:''}${elim.length?`; eliminated: ${elim.map(p=>p.name+' ('+p.pick+' '+w15Out[p.name].label+')').join(', ')}`:''}.`;
+ const survivorOrder=[...survivorNames].sort((a,b)=>(onLatest.has(b)?1:0)-(onLatest.has(a)?1:0)||(w14Res[b]?1:0)-(w14Res[a]?1:0)||(w13Res[b]?1:0)-(w13Res[a]?1:0)||(w12Res[b]?1:0)-(w12Res[a]?1:0)||((w15Out[a]?.state==='eliminated')?1:0)-((w15Out[b]?.state==='eliminated')?1:0)||a.localeCompare(b));
+ document.getElementById('survivorCounts').innerHTML=survivorRounds.map(([label,rows])=>`<span><b>${esc(label)}:</b> ${rows.length} reported</span>`).join('')+`<span class="pick-history"><b>Week 14 result:</b>&nbsp;${w14Alive.length} of ${survivorWeek14.length} advanced</span><span><b>Week 15:</b> ${alive.length} alive · ${pendingS.length} pending · ${elim.length} eliminated</span><span><b>Remaining survivors:</b> ${alive.length}</span>`;
  const roundCell=(p,i,name)=>{if(!p)return '<td><span class="tiny">— not reported</span></td>';let extra='';
   if(i===W11I&&survivorWeek11Results[p])extra=`<div class="complete">✓ Advanced · ${esc(survivorWeek11Results[p].result)}</div>`;
+  if(i===W14I&&name&&w14Res[name]){const o=w14Res[name];extra=`<div class="${o.state==='eliminated'?'elim':'complete'}">${o.state==='eliminated'?'✗':'✓'} ${esc(o.label)}</div>`;}
   if(i===W13I&&name&&w13Res[name]){const o=w13Res[name];extra=`<div class="${o.state==='eliminated'?'elim':'complete'}">${o.state==='eliminated'?'✗':'✓'} ${esc(o.label)}</div>`;}
   if(i===W12I&&name&&w12Res[name]){const o=w12Res[name];extra=`<div class="${o.state==='eliminated'?'elim':'complete'}">${o.state==='eliminated'?'✗':'✓'} ${esc(o.label)}</div>`;}
-  return `<td><span class="badge ${i===W14I?'current':''}">${esc(p)}</span>${extra}</td>`;};
- document.getElementById('survivorTracker').innerHTML=`<div class="tablewrap"><table class="survivor-table"><thead><tr><th>Participant</th><th>Opening</th><th>Week 8</th><th>Week 9</th><th>Week 10</th><th>Week 11</th><th>Week 12</th><th>Week 13</th><th>Week 14</th><th>Recorded used teams</th><th>Still unpicked · conditional</th></tr></thead><tbody>${survivorOrder.map(name=>{
+  return `<td><span class="badge ${i===W15I?'current':''}">${esc(p)}</span>${extra}</td>`;};
+ document.getElementById('survivorTracker').innerHTML=`<div class="tablewrap"><table class="survivor-table"><thead><tr><th>Participant</th><th>Opening</th><th>Week 8</th><th>Week 9</th><th>Week 10</th><th>Week 11</th><th>Week 12</th><th>Week 13</th><th>Week 14</th><th>Week 15</th><th>Recorded used teams</th><th>Still unpicked · conditional</th></tr></thead><tbody>${survivorOrder.map(name=>{
     const picks=reportedByRound.map(round=>round[name]||null);
     const used=[...new Set(picks.filter(p=>p&&p!=='BYE'))];
     const byeCount=picks.filter(p=>p==='BYE').length;
     const complete=picks.every(Boolean);
     const free=allTeams.filter(t=>!used.includes(t));
-    const o=w14Out[name];
-    const pickCells=picks.map((p,i)=>{if(i!==W14I||!p||!o)return roundCell(p,i,name);const cls=o.state==='eliminated'?'elim':o.state==='advanced'?'complete':o.state==='tie'?'unconfirmed':'live';const icon=o.state==='eliminated'?'✗ ':o.state==='advanced'?'✓ ':o.state==='tie'?'⚠ ':'⏳ ';return `<td><span class="badge current">${esc(p)}</span><div class="${cls}">${icon}${esc(o.label)}</div></td>`;}).join('');
-    const status=(!onLatest.has(name)&&w12Res[name]?.state==='eliminated')?'<div class="elim">Eliminated · Week 12</div>':(!onLatest.has(name)&&w13Res[name]?.state==='eliminated')?'<div class="elim">Eliminated · Week 13</div>':onLatest.has(name)?(o.state==='eliminated'?'<div class="elim">Eliminated · Week 14</div>':o.state==='advanced'?'<div class="complete">Alive · advanced Week 14</div>':o.state==='tie'?'<div class="unconfirmed">Week 14 tie · ruling needed</div>':'<div class="live">Alive · Week 14 pending</div>'):'';
+    const o=w15Out[name];
+    const pickCells=picks.map((p,i)=>{if(i!==W15I||!p||!o)return roundCell(p,i,name);const cls=o.state==='eliminated'?'elim':o.state==='advanced'?'complete':o.state==='tie'?'unconfirmed':'live';const icon=o.state==='eliminated'?'✗ ':o.state==='advanced'?'✓ ':o.state==='tie'?'⚠ ':'⏳ ';return `<td><span class="badge current">${esc(p)}</span><div class="${cls}">${icon}${esc(o.label)}</div></td>`;}).join('');
+    const status=(!onLatest.has(name)&&w12Res[name]?.state==='eliminated')?'<div class="elim">Eliminated · Week 12</div>':(!onLatest.has(name)&&w13Res[name]?.state==='eliminated')?'<div class="elim">Eliminated · Week 13</div>':(!onLatest.has(name)&&w14Res[name]?.state==='eliminated')?'<div class="elim">Eliminated · Week 14</div>':onLatest.has(name)?(o.state==='eliminated'?'<div class="elim">Eliminated · Week 15</div>':o.state==='advanced'?'<div class="complete">Alive · advanced Week 15</div>':o.state==='tie'?'<div class="unconfirmed">Week 15 tie · ruling needed</div>':'<div class="live">Alive · Week 15 pending</div>'):'';
     const remainingLabel=complete?`${free.length} teams not picked`:'Incomplete history';
     const remainingHelp=complete?'Remaining by reported picks:':'Possible unpicked teams; missing rounds may reduce this list:';
     return `<tr class="${name==='S. McIntire'?'focus-row':''}"><td class="name">${esc(name)}${status}</td>${pickCells}<td>${used.map(t=>`<span class="badge">${esc(t)}</span>`).join('')}${byeCount?`<div class="tiny">${byeCount} BYE recorded</div>`:''}</td><td><details><summary>${esc(remainingLabel)}</summary><div class="avail">${remainingHelp}<br>${esc(free.join(' · '))}</div></details></td></tr>`;
-  }).join('')}</tbody></table></div><p class="note">All six Week 11 entries advanced (Bills 26–9 over Miami; Chiefs 34–7 over Arizona). In Week 12, Picardi and O'Rourke were eliminated when the Cowboys lost 39–38 to the Eagles; the other four advanced. In Week 13 all four advanced (Broncos 41–10 over Miami; Lions 20–12 at Atlanta). A loss eliminates; unfinished games are pending, and no tie rule is recorded here, so any tie is flagged rather than decided. For the other 11 players, unreported rounds prevent a definitive availability or elimination assessment. Team availability is based only on the recorded rounds; no other outcomes or elimination statuses are inferred.</p>`;
- document.getElementById('survivorHistory').innerHTML=survivorRounds.map(([label,selections],i)=>`<details class="history-toggle" ${i===0?'open':''}><summary>${esc(label)} · ${selections.length} reported picks</summary><div class="smallgrid">${orderedNames(selections).map(p=>{let tag='';if(label==='Week 11'&&survivorWeek11Results[p.pick])tag='<div class="complete">✓ Advanced</div>';if(label==='Week 12'){const o=w12Res[p.name];tag=o.state==='eliminated'?'<div class="elim">✗ Eliminated</div>':'<div class="complete">✓ Advanced</div>';}if(label==='Week 13'){const o=w13Res[p.name];tag=o.state==='eliminated'?'<div class="elim">✗ Eliminated</div>':'<div class="complete">✓ Advanced</div>';}if(label==='Week 14'){const o=w14Out[p.name];tag=o.state==='eliminated'?'<div class="elim">✗ Eliminated</div>':o.state==='advanced'?'<div class="complete">✓ Advanced</div>':o.state==='tie'?'<div class="unconfirmed">⚠ Tie — ruling needed</div>':'<div class="live">⏳ Pending</div>';}return `<div class="surv"><b>${esc(p.name)}</b>${esc(p.pick)}${tag}</div>`;}).join('')}</div></details>`).join('');
- const entering=(p,w)=>w===14?p.through13:w===13?p.through12:w===12?p.through11:w===11?p.through10:w===10?p.through9:p['enteringW'+w];
- const after=(p,w)=>w===14?p.through14:w===13?p.through13:w===12?p.through13:w===11?p.through11:w===10?p.through10:w===9?p.through9:p['enteringW'+(w+1)];
- document.getElementById('historicalWeeks').innerHTML=[7,8,9,10,11,12,13,14].map(w=>{
+  }).join('')}</tbody></table></div><p class="note">All six Week 11 entries advanced (Bills 26–9 over Miami; Chiefs 34–7 over Arizona). In Week 12, Picardi and O'Rourke were eliminated when the Cowboys lost 39–38 to the Eagles; the other four advanced. In Week 13 all four advanced (Broncos 41–10 over Miami; Lions 20–12 at Atlanta). In Week 14 all four advanced with the Bears (29–23 at Miami). A loss eliminates; unfinished games are pending, and no tie rule is recorded here, so any tie is flagged rather than decided. For the other 11 players, unreported rounds prevent a definitive availability or elimination assessment. Team availability is based only on the recorded rounds; no other outcomes or elimination statuses are inferred.</p>`;
+ document.getElementById('survivorHistory').innerHTML=survivorRounds.map(([label,selections],i)=>`<details class="history-toggle" ${i===0?'open':''}><summary>${esc(label)} · ${selections.length} reported picks</summary><div class="smallgrid">${orderedNames(selections).map(p=>{let tag='';if(label==='Week 11'&&survivorWeek11Results[p.pick])tag='<div class="complete">✓ Advanced</div>';if(label==='Week 12'){const o=w12Res[p.name];tag=o.state==='eliminated'?'<div class="elim">✗ Eliminated</div>':'<div class="complete">✓ Advanced</div>';}if(label==='Week 13'){const o=w13Res[p.name];tag=o.state==='eliminated'?'<div class="elim">✗ Eliminated</div>':'<div class="complete">✓ Advanced</div>';}if(label==='Week 14'){const o=w14Res[p.name];tag=o.state==='eliminated'?'<div class="elim">✗ Eliminated</div>':'<div class="complete">✓ Advanced</div>';}if(label==='Week 15'){const o=w15Out[p.name];tag=o.state==='eliminated'?'<div class="elim">✗ Eliminated</div>':o.state==='advanced'?'<div class="complete">✓ Advanced</div>':o.state==='tie'?'<div class="unconfirmed">⚠ Tie — ruling needed</div>':'<div class="live">⏳ Pending</div>';}return `<div class="surv"><b>${esc(p.name)}</b>${esc(p.pick)}${tag}</div>`;}).join('')}</div></details>`).join('');
+ const entering=(p,w)=>w===15?p.through14:w===14?p.through13:w===13?p.through12:w===12?p.through11:w===11?p.through10:w===10?p.through9:p['enteringW'+w];
+ const after=(p,w)=>w===15?p.through15:w===14?p.through14:w===13?p.through14:w===12?p.through14:w===11?p.through11:w===10?p.through10:w===9?p.through9:p['enteringW'+(w+1)];
+ document.getElementById('historicalWeeks').innerHTML=[7,8,9,10,11,12,13,14,15].map(w=>{
   const order=[...players].sort((a,b)=>entering(b,w)-entering(a,w)||a.name.localeCompare(b.name));
   let rank=0,last=null;
   const trs=order.map((p,i)=>{
    if(last!==entering(p,w)){rank=i+1;last=entering(p,w);}
    const earned=p['w'+w+'pts'];
    const end=after(p,w);
-   const warn=earned==null?(w===14?`<span class="${p.w14status==='Live'?'live':'unconfirmed'}">${p.w14status==='Live'?'Live':'Pending'}</span>`:'<span class="unconfirmed">⚠ Disputed source total</span>'):`+${earned}`;
-   return `<tr class="${p.name==='B. McIntire'||p.name==='S. McIntire'?'focus-row':''}"><td class="rank">${rank}</td><td class="name">${esc(p.name)}</td><td class="num">${entering(p,w)}</td><td><span class="badge current">${esc(p['w'+w])}</span></td><td class="num">${warn}</td><td class="num">${end}${w===14&&earned==null?'*':''}</td></tr>`;
+   const warn=earned==null?(w===15?`<span class="${p.w15status==='Live'?'live':'unconfirmed'}">${p.w15status==='Live'?'Live':'Pending'}</span>`:'<span class="unconfirmed">⚠ Disputed source total</span>'):`+${earned}`;
+   return `<tr class="${p.name==='B. McIntire'||p.name==='S. McIntire'?'focus-row':''}"><td class="rank">${rank}</td><td class="name">${esc(p.name)}</td><td class="num">${entering(p,w)}</td><td><span class="badge current">${esc(p['w'+w])}</span></td><td class="num">${warn}</td><td class="num">${end}${w===15&&earned==null?'*':''}</td></tr>`;
   }).join('');
   const head=`<thead><tr><th>Entering rank</th><th>Participant</th><th>Entering Week ${w}</th><th>Week ${w} pick</th><th>Points gained</th><th>After Week ${w}</th></tr></thead>`;
-  return `<details class="history-toggle" ${w===14?'open':''}><summary>Week ${w} · 19 picks & standings${w===14?(players.some(p=>p.w14pending)?' · provisional':' · final'):''}${w===11||w===12||w===13?' · final (official sheet totals)':''}</summary><div class="tablewrap historical-table"><table>${head}<tbody>${trs}</tbody></table></div>${w===14&&players.some(p=>p.w14pending)?'<p class="note">* Provisional: Week 14 game live or not yet started; shown at the official Week 13 total until final.</p>':''}${w===13?'<p class="note">Week 13 totals are the official pool-sheet figures from the Week 14 sheet; every Week 13 gain matches the team\'s final score.</p>':''}${w===12?'<p class="note">Week 12 totals are the official pool-sheet figures from the Week 14 sheet; every Week 12 gain matches the team\'s final score.</p>':''}${w===11?'<p class="note">Week 11 totals are the official pool-sheet figures. Every Week 11 gain matches the team\'s final score (S. McIntire and Enright: Bengals 20).</p>':''}${w===8?'<p class="note">Leonard: the Week 8 sheet lists 143, but the corrected entered total is 142 (125 + 17 in Week 7); Falcons added 0 in Week 8, leaving 142 entering Week 9.</p>':''}</details>`;
+  return `<details class="history-toggle" ${w===15?'open':''}><summary>Week ${w} · 19 picks & standings${w===15?(players.some(p=>p.w15pending)?' · provisional':' · final'):''}${w===11||w===12||w===13||w===14?' · final (official sheet totals)':''}</summary><div class="tablewrap historical-table"><table>${head}<tbody>${trs}</tbody></table></div>${w===15&&players.some(p=>p.w15pending)?'<p class="note">* Provisional: Week 15 game live or not yet started; shown at the official Week 13 total until final.</p>':''}${w===14?'<p class="note">Week 14 totals are the official pool-sheet figures from the Week 15 sheet.</p>':''}${w===13?'<p class="note">Week 13 totals are the official pool-sheet figures from the Week 15 sheet; every Week 13 gain matches the team\'s final score.</p>':''}${w===12?'<p class="note">Week 12 totals are the official pool-sheet figures from the Week 15 sheet; every Week 12 gain matches the team\'s final score.</p>':''}${w===11?'<p class="note">Week 11 totals are the official pool-sheet figures. Every Week 11 gain matches the team\'s final score (S. McIntire and Enright: Bengals 20).</p>':''}${w===8?'<p class="note">Leonard: the Week 8 sheet lists 143, but the corrected entered total is 142 (125 + 17 in Week 7); Falcons added 0 in Week 8, leaving 142 entering Week 9.</p>':''}</details>`;
  }).join('');
  document.getElementById('featured').innerHTML=['B. McIntire','S. McIntire'].map(n=>{
   const p=players.find(x=>x.name===n);
   const ranking=rankOf[n];
   const usedCount=new Set(Array.from({length:CUR},(_,i)=>p['w'+(i+1)])).size;
   const label=n==='B. McIntire'?"Brett's Picks to Date":"Scott's Picks to Date";
-  const gapTxt=lead===p.through14?`Leader by ${runnerUp?lead-runnerUp.through14:0}`:`${lead-p.through14} behind leader`;
-  const thirdTxt=p.through14>=third?'in top 3':`${third-p.through14} behind 3rd`;
-  let history=Array.from({length:CUR},(_,i)=>{const w=i+1;const isCurrent=w===CUR;const pts=p['w'+w+'pts'];return `<span class="${isCurrent?'new':''}">Week ${w} · ${esc(p['w'+w])}${isCurrent&&pts==null?' ('+(p.w14status==='Live'?'':'pending — ')+esc(pendingNote(p))+')':pts==null?' (score not recorded)':` (${pts})`}</span>`}).join('');
-  return `<div class="pick-card"><div class="label">${label}</div><div class="pick-name">${esc(n)}</div><div class="pick-stats">${p.through14} points${p.w14pending?' (provisional)':''} · Rank ${ranking} · ${gapTxt} · ${thirdTxt} · Week 14: <strong>${esc(p.w14)}</strong> ${p.w14pending?(p.w14status==='Live'?'live':'pending'):'+'+p.w14pts} · ${allTeams.length-usedCount} teams remaining</div><div class="pick-history">${history}</div></div>`;
+  const gapTxt=lead===p.through15?`Leader by ${runnerUp?lead-runnerUp.through15:0}`:`${lead-p.through15} behind leader`;
+  const thirdTxt=p.through15>=third?'in top 3':`${third-p.through15} behind 3rd`;
+  let history=Array.from({length:CUR},(_,i)=>{const w=i+1;const isCurrent=w===CUR;const pts=p['w'+w+'pts'];return `<span class="${isCurrent?'new':''}">Week ${w} · ${esc(p['w'+w])}${isCurrent&&pts==null?' ('+(p.w15status==='Live'?'':'pending — ')+esc(pendingNote(p))+')':pts==null?' (score not recorded)':` (${pts})`}</span>`}).join('');
+  return `<div class="pick-card"><div class="label">${label}</div><div class="pick-name">${esc(n)}</div><div class="pick-stats">${p.through15} points${p.w15pending?' (provisional)':''} · Rank ${ranking} · ${gapTxt} · ${thirdTxt} · Week 15: <strong>${esc(p.w15)}</strong> ${p.w15pending?(p.w15status==='Live'?'live':'pending'):'+'+p.w15pts} · ${allTeams.length-usedCount} teams remaining</div><div class="pick-history">${history}</div></div>`;
  }).join('');
  // ---- QA checks ----
- if(players.length===19&&Object.keys(officialThrough13).length===19)QA_OK.push('All 19 Total Points participants matched to the Week 14 sheet (19 of 19 Week 13 totals and Week 14 picks recorded).');
- if(players.every(p=>p.through14===p.through13+(p.w14final??0)))QA_OK.push('Every total = official Week 13 total + final Week 14 points only (no double counting).');
+ if(players.length===19&&Object.keys(officialThrough14).length===19)QA_OK.push('All 19 Total Points participants matched to the Week 15 sheet (19 of 19 Week 14 totals and Week 15 picks recorded).');
+ if(players.every(p=>p.through15===p.through14+(p.w15final??0)))QA_OK.push('Every total = official Week 14 total + final Week 15 points only (no double counting).');
  const b=players.find(p=>p.name==='B. McIntire'),s=players.find(p=>p.name==='S. McIntire');
- QA_OK.push(`Brett's Week 14 pick: ${b.w14} ${b.w14==='Panthers'?'✓':'✗'} · Scott's Week 14 pick: ${s.w14} ${s.w14==='Panthers'?'✓':'✗'} · Scott's Survivor #2 pick: ${survivorWeek14.find(p=>p.name==='S. McIntire').pick} ✓`);
- if(!QA.some(x=>x.includes('Week 14 sheet shows')))QA_OK.push('Week 13 totals on the Week 14 sheet all reconcile with Week 12 totals + Week 13 final team scores.');
- if(!QA.some(x=>x.includes('single-use')))QA_OK.push('No Week 14 Total Points pick repeats a team the participant already used.');
- if(!QA.some(x=>x.startsWith('Survivor:')))QA_OK.push('All four Survivor Pool #2 Week 14 picks are unused teams for those participants.');
+ QA_OK.push(`Brett's Week 15 pick: ${b.w15} ${b.w15==='Rams'?'✓':'✗'} · Scott's Week 15 pick: ${s.w15} ${s.w15==='Broncos'?'✓':'✗'} · Scott's Survivor #2 pick: ${survivorWeek15.find(p=>p.name==='S. McIntire').pick} ✓`);
+ if(!QA.some(x=>x.includes('Week 15 sheet shows')))QA_OK.push('Week 14 totals on the Week 15 sheet all reconcile with Week 13 totals + Week 14 final team scores.');
+ if(!QA.some(x=>x.includes('single-use')))QA_OK.push('No Week 15 Total Points pick repeats a team the participant already used.');
+ if(!QA.some(x=>x.startsWith('Survivor:')))QA_OK.push('All four Survivor Pool #2 Week 15 picks are unused teams for those participants.');
  QA.push('No payout amounts are recorded in this tracker; the top-three positions are marked, but prize figures are not shown.');
  const qaHtml=[...QA.map(x=>`<li>⚠ ${esc(x)}</li>`),...QA_OK.map(x=>`<li>✓ ${esc(x)}</li>`)].join('');
  document.getElementById('qaList').innerHTML=qaHtml;
