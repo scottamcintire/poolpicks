@@ -24,9 +24,9 @@ details summary{cursor:pointer;font-weight:700;color:var(--accent)}details[open]
 .cards{grid-template-columns:repeat(4,1fr)}.live{color:#b45309;font-weight:700;font-size:12px}.elim{color:#b91c1c;font-weight:700;font-size:12px}.top3{display:inline-block;white-space:nowrap;margin-top:4px;padding:2px 6px;border-radius:999px;background:#fef3c7;color:#92400e;font-size:10px;font-weight:800;letter-spacing:.03em}.qa li{margin:2px 0}.impact{display:block;font-size:11px;font-weight:600;color:#475569;margin-top:3px}
 @media(max-width:700px){.cards,.featured-picks,.smallgrid{grid-template-columns:1fr}header{padding:20px}main{padding:12px}h1{font-size:25px}}
 </style></head><body>
-<header><h1>Total Points Pool</h1><p>Season leaderboard • single-use team tracker • Updated Mon, Dec 14, 2026, 5:14 PM ET · All Week 14 pool games final · Steelers @ Jaguars (no picks) tonight</p></header>
+<header><h1>Total Points Pool</h1><p>Season leaderboard • single-use team tracker • Updated Mon, Dec 21, 2026, 7:00 AM ET · Week 14 FINAL — all games complete</p></header>
 <main>
-<div class="notice"><strong>Week 14 — every pool pick is now final.</strong> Official totals through Week 13 come from the pool sheet; Week 14 points are added only from FINAL games. The one remaining game, Steelers @ Jaguars (Mon 8:15 PM ET), has no Total Points or Survivor #2 picks, so these standings will not change. They become official once the Week 15 sheet confirms them. Scores retrieved <span id="scoreStamp"></span>. <span id="noticeStatus"></span></div>
+<div class="notice"><strong>Week 14 standings — FINAL.</strong> All 15 Week 14 games are complete (last game: Jaguars 27, Steelers 9 on Monday night). Official totals through Week 13 come from the pool sheet; Week 14 points are from final NFL scores. Scores retrieved <span id="scoreStamp"></span>. <span id="noticeStatus"></span></div>
 <div class="featured-picks" id="featured"></div>
 <div class="cards">
   <div class="card"><div class="label">Leader</div><div class="big" id="leader"></div><div class="sub" id="leadsub">Thru W13 + final W14 games</div></div>
@@ -56,7 +56,7 @@ const survivorWeek8=[{"name":"DiSarcina","pick":"Cowboys"},{"name":"S. McIntire"
 const survivorWeek9=[{"name":"Picardi","pick":"BYE"},{"name":"Bechta","pick":"Jaguars"},{"name":"O'Rourke","pick":"Chiefs"},{"name":"S. McIntire","pick":"Chiefs"},{"name":"Leonard","pick":"Chiefs"},{"name":"Morrison","pick":"49ers"}];
 const survivorPicks=[{"name":"Picardi","pick":"Jaguars"},{"name":"Bechta","pick":"Bills"},{"name":"O'Rourke","pick":"Jaguars"},{"name":"S. McIntire","pick":"Jaguars"},{"name":"Leonard","pick":"Jaguars"},{"name":"Morrison","pick":"Rams"}];
 const survivorWeek11=[{"name": "Picardi", "pick": "Chiefs"}, {"name": "Bechta", "pick": "Chiefs"}, {"name": "O'Rourke", "pick": "Bills"}, {"name": "S. McIntire", "pick": "Bills"}, {"name": "Leonard", "pick": "Bills"}, {"name": "Morrison", "pick": "Bills"}];
-const SCORE_UPDATE={stamp:'Mon, Dec 14, 2026 · 5:14 PM ET',source:'ESPN and NFL.com (Bills–Packers also confirmed by AP and the Bills/Packers team sites)'};
+const SCORE_UPDATE={stamp:'Mon, Dec 21, 2026 · 7:00 AM ET',source:'plaintextsports.com (Sunday games earlier confirmed on ESPN and NFL.com)'};
 const W13_SOURCE='Final scores from plaintextsports.com; Week 13 cumulative totals confirmed by the official Week 14 pool sheet';
 const W12_SOURCE='Final scores from plaintextsports.com (all games confirmed final on NFL.com); Week 12 cumulative totals confirmed by the official Week 13 pool sheet';
 const W11_SOURCE='Final scores from plaintextsports.com (cross-checked with NFL.com and ESPN); Week 11 cumulative totals from the official pool sheet';
@@ -240,7 +240,7 @@ const week14Games=[
  {day:'Sun Dec 13',away:'Giants',as:10,home:'Seahawks',hs:38,status:'Final'},
  {day:'Sun Dec 13',away:'Rams',as:12,home:'49ers',hs:27,status:'Final'},
  {day:'Sun Dec 13',away:'Bills',as:40,home:'Packers',hs:37,status:'Final'},
- {day:'Mon Dec 14',away:'Steelers',as:null,home:'Jaguars',hs:null,status:'Not started',clock:'8:15 PM ET'}
+ {day:'Mon Dec 14',away:'Steelers',as:9,home:'Jaguars',hs:27,status:'Final'}
 ];
 const week14ByTeam=indexGames(week14Games,'Week 14 scoreboard');
 const byeTeams14=allTeams.filter(t=>!week14ByTeam[t]);
